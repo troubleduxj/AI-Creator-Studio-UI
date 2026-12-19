@@ -1,0 +1,8 @@
+{
+  "name": "墨流工坊 · 个人自媒体工作台",
+  "description": "面向个人自媒体创作者的全链路工作台，集成多平台内容发布、粉丝与变现数据看板、AI 文案标题优化、一键多平台脚本适配、AI 配音合成、视频分镜、互动自动回复、日程规划与素材库管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
